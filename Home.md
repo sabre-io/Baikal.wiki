@@ -1,1 +1,1 @@
-Welcome to the Baikal wiki!
+Welcome to the Baikal Server wiki pages.
