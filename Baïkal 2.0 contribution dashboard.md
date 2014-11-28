@@ -4,7 +4,7 @@ Welcome to the Baïkal Server 2 wiki pages.
 
 Baïkal 2.0 is expected for delivery during Q1 2015.
 
-**Don't hold your breath, though :) The more help we'll get, the likelier this expectation will be met.**
+**Don't hold your breath, though; the more help we'll get, the likelier this expectation will be met.**
 
 ## Roadmap till 2.0
 
