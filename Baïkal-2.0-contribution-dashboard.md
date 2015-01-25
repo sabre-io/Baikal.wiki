@@ -12,10 +12,9 @@ See <https://github.com/netgusto/Baikal/issues?q=is%3Aopen+is%3Aissue+milestone%
 
 **Tasks list (in no particular order)**
 
-* #308: Make REST Api writable (and web clients also)
-* #305: Grouping contacts ?
 * #304: Invitations
 * #303: Shared calendars / contacts and fine grained permissions
+* #305: Grouping contacts ?
 * #297: Please support nginx with Baikal2
 * #294: Apple iOS Configuration Profile support
 * #282: An ICS-File Importer / Exporter will be awesome
@@ -26,3 +25,6 @@ See <https://github.com/netgusto/Baikal/issues?q=is%3Aopen+is%3Aissue+milestone%
 * #135: HTTPS project website / signing .zip bundles of baikal releases
 
 To help, please get in touch with us @netgusto.
+
+**Done or almost done**
+* #308: Make REST Api writable (and web clients also)
