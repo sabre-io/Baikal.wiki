@@ -1,11 +1,5 @@
 Welcome to the Baïkal Server 2 wiki pages.
 
-## Release date
-
-Baïkal 2.0 is expected for delivery during Q1 2015.
-
-**Don't hold your breath, though; the more help we'll get, the likelier this expectation will be met.**
-
 ## Roadmap till 2.0
 
 See <https://github.com/netgusto/Baikal/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Ba%C3%AFkal+2.0.0%22>
