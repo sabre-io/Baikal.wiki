@@ -9,6 +9,7 @@ But it also needs:
 
     php-xml 
     php-mbstring
+    php-mysql (if mysql is used for storage)
 
 ## Installation (for Ubuntu 16.04)
     apt install php-xml php-mbstring
