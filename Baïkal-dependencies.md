@@ -1,7 +1,7 @@
 # Baikal dependencies
 
 [Baïkal install instructions](http://sabre.io/baikal/install/) only mention:
-* PHP 7
+* PHP 7/8
 * MySQL or SQLite
 * Apache or Nginx
 
