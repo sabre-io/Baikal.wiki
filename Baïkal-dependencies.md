@@ -1,4 +1,4 @@
-# Baikal dependencies
+# Baïkal dependencies
 
 [Baïkal install instructions](http://sabre.io/baikal/install/) only mention:
 * PHP 7/8
